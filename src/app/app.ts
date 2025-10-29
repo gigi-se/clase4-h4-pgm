@@ -1,12 +1,11 @@
-import { Component, signal } from '@angular/core';
-import { RouterOutlet } from '@angular/router';
+import { Component } from '@angular/core';
+import { BuscadorPalabras } from './buscador-palabras/buscador-palabras';
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet],
-  templateUrl: './app.html',
-  styleUrl: './app.css'
+  standalone: true,
+  imports: [BuscadorPalabras],
+  template: `<app-buscador-palabras></app-buscador-palabras>`,
 })
-export class App {
-  protected readonly title = signal('angularClase1');
-}
+
+export class App {}

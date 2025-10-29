@@ -1,0 +1,19 @@
+
+
+<div class="contenedor">
+  <h2>🔍 Buscador de Palabras - Gisselle Severich </h2>
+
+  <label>Introducir una oración:</label>
+  <input type="text" [(ngModel)]="oracion" placeholder="Escribe una oración">
+
+  <label>Introducir una palabra:</label>
+  <input type="text" [(ngModel)]="palabra" placeholder="Escribe una palabra">
+
+  <div class="botones">
+    <button (click)="buscar()">Buscar</button>
+    <button (click)="limpiar()">Limpiar</button>
+  </div>
+
+  <p class="mensaje">{{ mensaje }}</p>
+</div>
+
